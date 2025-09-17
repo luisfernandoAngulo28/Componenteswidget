@@ -13,6 +13,7 @@ class AppRoutes {
     MenuOptions(route: 'avatar', icon: Icons.supervised_user_circle_outlined, name: 'Avatar widget', screen: const AvatarScreen()),
     MenuOptions(route: 'card', icon: Icons.card_membership, name: 'Card widget', screen: const CardScreen()),
     MenuOptions(route: 'input', icon: Icons.input_outlined, name: 'Input widget', screen: const InputsScreen()),
+    MenuOptions(route: 'users', icon: Icons.people, name: 'Lista de Usuarios', screen: const UserListScreen()),
   ];
 
   static Map<String, Widget Function(BuildContext)> getAppRoute() {

@@ -5,3 +5,4 @@ export 'package:components_application/screens/alert_screen.dart';
 export 'package:components_application/screens/avatar_screen.dart';
 export 'package:components_application/screens/card_screen.dart';
 export 'package:components_application/screens/inputs_screen.dart';
+export 'package:components_application/screens/user_list_screen.dart';
